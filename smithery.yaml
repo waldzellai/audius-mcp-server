@@ -1,0 +1,17 @@
+runtime: "container"
+
+startCommand:
+  type: "http"
+  configSchema:
+    type: "object"
+    properties:
+      apiKey:
+        type: "string"
+        title: "Audius API Key"
+        description: "Optional API key for enhanced features"
+      nodeUrl:
+        type: "string"
+        title: "Discovery Node URL"
+        description: "Audius discovery node endpoint"
+        default: "https://discoveryprovider.audius.co"
+    required: []
